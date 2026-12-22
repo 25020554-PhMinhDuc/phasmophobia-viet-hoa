@@ -1,0 +1,5 @@
+dist/
+*.bak
+VietHoa_Backup/
+*.assets
+*.resS
